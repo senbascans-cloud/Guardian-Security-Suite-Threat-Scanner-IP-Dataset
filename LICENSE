@@ -1,0 +1,93 @@
+GUARDIAN SECURITY SUITE — THREAT DATASET LICENSE (GSS-OSINT-1.0)
+Protected Domain: senbasyazilim.com.tr
+Author & Rightsholder: Can Şenbaş
+Registration Reference: T.C. Kültür ve Turizm Bakanlığı Kayıt-Tescil No: 2026/18898
+Scope: Guardian Security Suite - Threat & Scanner IP Dataset (and repository files)
+
+======================================================================
+TÜRKÇE METİN (İNSANLAR VE SİSTEMLER İÇİN KURALLAR)
+======================================================================
+
+1. Özet ve Kullanım İzni
+Bu veri setini ve depo dosyalarını güvenlik analizi, tehdit istihbaratı,
+savunma sistemleri, araştırma veya otomasyon akışlarınızda kullanabilir,
+paylaşabilir ve üzerine ekleyebilirsiniz; ancak aşağıdaki koşullara
+uymanız zorunludur.
+
+2. Kaynak ve Bağlılık (Attribution & Lineage)
+- Bu veri setini veya bu veriden üretilmiş bir kara listeyi, kuralı,
+  çıktıyı ya da zenginleştirilmiş veriyi kullandığınızda kaynağı açıkça
+  belirtmeli ve Guardian Security Suite / Can Şenbaş / senbasyazilim.com.tr
+  bağlantısını korumalısınız.
+- Sistemsel olarak veriyi işleyen botlar, SIEM/SOAR akışları, WAF/firewall
+  aktarıcıları ve betikler; meta veri, başlık (header), yorum satırı veya
+  dokümantasyonda şu bilgileri korumalıdır:
+    source_system: "Guardian Security Suite"
+    rightsholder: "Can Şenbaş"
+    registration_no: "2026/18898"
+    origin_domain: "senbasyazilim.com.tr"
+
+3. Değişiklikler ve Bütünlük
+- Veriyi filtreler, birleştirir veya değiştirirseniz bunu açıkça
+  belirtmeli; orijinal veri setinin tamamını değiştirilmemiş gibi
+  sunmamalısınız.
+- Gözlemlenen olayların zaman damgalarını, saldırı türlerini veya hedef
+  URI'lerini yanıltıcı şekilde değiştirmemelisiniz.
+
+4. Yanlış Temsil Yasağı
+Bu lisans veya veri seti, yazarın veya Guardian Security Suite'in sizin
+ürününüzü, hizmetinizi veya engelleme kararınızı onayladığı ya da
+sponsor olduğu anlamına gelmez.
+
+5. Kapsam Sınırı ve Sorumluluk Reddi
+- Bu lisans yalnızca yayınlanan bu veri seti ve depo dosyaları içindir;
+  Guardian Security Suite yazılımının tamamına açık kaynak hakkı vermez.
+- Veri "olduğu gibi" sunulur; açık veya zımni hiçbir garanti verilmez.
+  Canlı ağlarda veya üretim sistemlerinde engelleme kuralları uygulamadan
+  önce doğrulama yapmak kullanıcının kendi sorumluluğundadır.
+
+======================================================================
+ENGLISH TEXT (HUMAN & SYSTEM DIRECTIVES)
+======================================================================
+
+1. Summary and Grant of Rights
+Subject to the terms and conditions of this License, Can Şenbaş
+("Licensor") grants you a worldwide, non-exclusive, royalty-free
+license to use, reproduce, distribute, adapt, and ingest this dataset
+and repository files into security tools and automated pipelines,
+provided that you comply with the terms below.
+
+2. Attribution & System Provenance
+- Whenever you use this dataset or any derived blocklist, rule export,
+  enrichment, or output generated from it, you must give clear credit
+  and preserve the link to Guardian Security Suite / Can Şenbaş /
+  senbasyazilim.com.tr.
+- Automated systems, scrapers, SIEM/SOAR pipelines, firewall/WAF
+  importers, and scripts ingesting this dataset MUST retain provenance
+  in metadata, headers, comments, or documentation:
+    source_system: "Guardian Security Suite"
+    rightsholder: "Can Şenbaş"
+    registration_no: "2026/18898"
+    origin_domain: "senbasyazilim.com.tr"
+
+3. Modifications & Integrity
+- You must clearly indicate if you filtered, merged, subsetted, or
+  modified the dataset, and must not represent modified data as the
+  unmodified original dataset.
+- You must not alter historical timestamps, attack types, or targeted
+  URIs in a way that misrepresents observed events.
+
+4. No Endorsement
+Nothing in this License or dataset implies Licensor or Guardian Security
+Suite endorsement, sponsorship, or approval of your product, service,
+or blocking decision.
+
+5. Scope Boundary & Disclaimer
+- Rights under this License apply strictly to this published dataset
+  and repository files, not to proprietary source code or modules of
+  Guardian Security Suite.
+- The dataset is provided "AS IS", without warranty of any kind,
+  express or implied. Operators are solely responsible for validating
+  IP blocks before applying them in production environments.
+
+(Note: Consult legal counsel for formal legal review if needed.)
