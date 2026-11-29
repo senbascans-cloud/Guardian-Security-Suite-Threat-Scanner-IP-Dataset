@@ -1,0 +1,2131 @@
+{
+  "metadata": {
+    "source": "Guardian Security Suite",
+    "owner": "Can Şenbaş",
+    "registration_no": "2026/18898",
+    "protected_domain": "senbasyazilim.com.tr",
+    "generated_at": "2026-11-29T11:31:00+03:00",
+    "period": {
+      "start": "2026-09-04 10:12:57",
+      "end": "2026-11-29 11:09:34"
+    },
+    "excluded_note": "Admin test traffic (ANOMALY_DETECTED on /admin/*) excluded per owner verification",
+    "total_unique_blacklisted_ips": 54,
+    "total_blocked_attacks": 93
+  },
+  "blacklist_ips": [
+    "199.235.134.208",
+    "34.61.23.52",
+    "54.226.26.241",
+    "3.94.137.21",
+    "104.206.93.38",
+    "150.230.189.166",
+    "152.42.240.206",
+    "157.151.244.160",
+    "34.124.228.234",
+    "44.227.127.2",
+    "50.2.108.114",
+    "78.108.218.123",
+    "104.234.53.243",
+    "128.1.223.181",
+    "128.1.223.200",
+    "136.108.187.133",
+    "136.113.110.186",
+    "136.65.113.94",
+    "136.67.158.178",
+    "136.70.110.66",
+    "136.90.74.16",
+    "138.197.159.118",
+    "139.99.220.168",
+    "141.148.82.126",
+    "143.110.215.137",
+    "187.40.246.9",
+    "189.75.178.183",
+    "209.87.164.207",
+    "216.24.219.100",
+    "34.138.110.89",
+    "34.148.249.75",
+    "34.178.238.215",
+    "34.181.255.33",
+    "34.182.31.22",
+    "34.187.206.154",
+    "34.23.90.80",
+    "34.24.150.246",
+    "34.26.31.255",
+    "34.53.217.213",
+    "34.62.244.234",
+    "34.91.36.73",
+    "35.194.72.220",
+    "35.203.187.5",
+    "35.221.47.92",
+    "35.226.30.74",
+    "35.238.77.107",
+    "35.245.15.205",
+    "40.160.95.89",
+    "45.131.193.223",
+    "5.180.179.199",
+    "5.27.13.218",
+    "51.158.253.231",
+    "51.159.211.208",
+    "98.98.100.230"
+  ],
+  "blacklist": [
+    {
+      "ip": "199.235.134.208",
+      "status": "blacklisted",
+      "severity": "high",
+      "total_blocked_requests": 17,
+      "first_seen": "2026-09-29 03:57:19",
+      "last_seen": "2026-09-29 03:57:22",
+      "attack_types": [
+        "SECURITY_SCANNER_BOT"
+      ],
+      "reasons": [
+        "Tespit edilen tarayıcı bot: go-http-client"
+      ],
+      "targeted_uris": [
+        "/wp-admin/fmadmin.php",
+        "/wp-content/plugins/Nxploited/Nx.php",
+        "/wp-content/plugins/bbpress/file5.php",
+        "/wp-content/plugins/buddypress/alfa.php",
+        "/wp-content/plugins/enhanced-text-widget/analyst/src/403x.php",
+        "/wp-content/plugins/hello-plus/classes/ehp-sarang.php",
+        "/wp-content/plugins/neoncore-themes/O/SrHD3odefault.php?p=",
+        "/wp-content/plugins/so-pinyin-slugs/inc/main_json.php",
+        "/wp-content/plugins/wp-cache-sys/index.php",
+        "/wp-content/themes/fukasawa/inc/classes/403.php",
+        "/wp-content/themes/news-portal/error.php",
+        "/wp-content/themes/theme-check/main.php",
+        "/wp-content/themes/theme-check/theme-check.php",
+        "/wp-includes/cookie.php",
+        "/wp-includes/core.php",
+        "/wp-includes/core/SrHD3odefault.php",
+        "/wp-includes/woocommerce-call.php"
+      ],
+      "user_agents": [
+        "Go-http-client/1.1"
+      ],
+      "events": [
+        {
+          "timestamp": "2026-09-29 03:57:22",
+          "attack_type": "SECURITY_SCANNER_BOT",
+          "method": "GET",
+          "uri": "/wp-includes/core/SrHD3odefault.php",
+          "reason": "Tespit edilen tarayıcı bot: go-http-client",
+          "user_agent": "Go-http-client/1.1",
+          "signature": null
+        },
+        {
+          "timestamp": "2026-09-29 03:57:22",
+          "attack_type": "SECURITY_SCANNER_BOT",
+          "method": "GET",
+          "uri": "/wp-content/plugins/Nxploited/Nx.php",
+          "reason": "Tespit edilen tarayıcı bot: go-http-client",
+          "user_agent": "Go-http-client/1.1",
+          "signature": null
+        },
+        {
+          "timestamp": "2026-09-29 03:57:22",
+          "attack_type": "SECURITY_SCANNER_BOT",
+          "method": "GET",
+          "uri": "/wp-admin/fmadmin.php",
+          "reason": "Tespit edilen tarayıcı bot: go-http-client",
+          "user_agent": "Go-http-client/1.1",
+          "signature": null
+        },
+        {
+          "timestamp": "2026-09-29 03:57:22",
+          "attack_type": "SECURITY_SCANNER_BOT",
+          "method": "GET",
+          "uri": "/wp-content/themes/theme-check/theme-check.php",
+          "reason": "Tespit edilen tarayıcı bot: go-http-client",
+          "user_agent": "Go-http-client/1.1",
+          "signature": null
+        },
+        {
+          "timestamp": "2026-09-29 03:57:21",
+          "attack_type": "SECURITY_SCANNER_BOT",
+          "method": "GET",
+          "uri": "/wp-content/plugins/wp-cache-sys/index.php",
+          "reason": "Tespit edilen tarayıcı bot: go-http-client",
+          "user_agent": "Go-http-client/1.1",
+          "signature": null
+        },
+        {
+          "timestamp": "2026-09-29 03:57:21",
+          "attack_type": "SECURITY_SCANNER_BOT",
+          "method": "GET",
+          "uri": "/wp-content/themes/theme-check/main.php",
+          "reason": "Tespit edilen tarayıcı bot: go-http-client",
+          "user_agent": "Go-http-client/1.1",
+          "signature": null
+        },
+        {
+          "timestamp": "2026-09-29 03:57:21",
+          "attack_type": "SECURITY_SCANNER_BOT",
+          "method": "GET",
+          "uri": "/wp-content/plugins/so-pinyin-slugs/inc/main_json.php",
+          "reason": "Tespit edilen tarayıcı bot: go-http-client",
+          "user_agent": "Go-http-client/1.1",
+          "signature": null
+        },
+        {
+          "timestamp": "2026-09-29 03:57:21",
+          "attack_type": "SECURITY_SCANNER_BOT",
+          "method": "GET",
+          "uri": "/wp-content/plugins/hello-plus/classes/ehp-sarang.php",
+          "reason": "Tespit edilen tarayıcı bot: go-http-client",
+          "user_agent": "Go-http-client/1.1",
+          "signature": null
+        },
+        {
+          "timestamp": "2026-09-29 03:57:21",
+          "attack_type": "SECURITY_SCANNER_BOT",
+          "method": "GET",
+          "uri": "/wp-content/themes/fukasawa/inc/classes/403.php",
+          "reason": "Tespit edilen tarayıcı bot: go-http-client",
+          "user_agent": "Go-http-client/1.1",
+          "signature": null
+        },
+        {
+          "timestamp": "2026-09-29 03:57:20",
+          "attack_type": "SECURITY_SCANNER_BOT",
+          "method": "GET",
+          "uri": "/wp-content/themes/news-portal/error.php",
+          "reason": "Tespit edilen tarayıcı bot: go-http-client",
+          "user_agent": "Go-http-client/1.1",
+          "signature": null
+        },
+        {
+          "timestamp": "2026-09-29 03:57:20",
+          "attack_type": "SECURITY_SCANNER_BOT",
+          "method": "GET",
+          "uri": "/wp-content/plugins/enhanced-text-widget/analyst/src/403x.php",
+          "reason": "Tespit edilen tarayıcı bot: go-http-client",
+          "user_agent": "Go-http-client/1.1",
+          "signature": null
+        },
+        {
+          "timestamp": "2026-09-29 03:57:20",
+          "attack_type": "SECURITY_SCANNER_BOT",
+          "method": "GET",
+          "uri": "/wp-includes/woocommerce-call.php",
+          "reason": "Tespit edilen tarayıcı bot: go-http-client",
+          "user_agent": "Go-http-client/1.1",
+          "signature": null
+        },
+        {
+          "timestamp": "2026-09-29 03:57:20",
+          "attack_type": "SECURITY_SCANNER_BOT",
+          "method": "GET",
+          "uri": "/wp-content/plugins/buddypress/alfa.php",
+          "reason": "Tespit edilen tarayıcı bot: go-http-client",
+          "user_agent": "Go-http-client/1.1",
+          "signature": null
+        },
+        {
+          "timestamp": "2026-09-29 03:57:20",
+          "attack_type": "SECURITY_SCANNER_BOT",
+          "method": "GET",
+          "uri": "/wp-includes/cookie.php",
+          "reason": "Tespit edilen tarayıcı bot: go-http-client",
+          "user_agent": "Go-http-client/1.1",
+          "signature": null
+        },
+        {
+          "timestamp": "2026-09-29 03:57:19",
+          "attack_type": "SECURITY_SCANNER_BOT",
+          "method": "GET",
+          "uri": "/wp-includes/core.php",
+          "reason": "Tespit edilen tarayıcı bot: go-http-client",
+          "user_agent": "Go-http-client/1.1",
+          "signature": null
+        },
+        {
+          "timestamp": "2026-09-29 03:57:19",
+          "attack_type": "SECURITY_SCANNER_BOT",
+          "method": "GET",
+          "uri": "/wp-content/plugins/bbpress/file5.php",
+          "reason": "Tespit edilen tarayıcı bot: go-http-client",
+          "user_agent": "Go-http-client/1.1",
+          "signature": null
+        },
+        {
+          "timestamp": "2026-09-29 03:57:19",
+          "attack_type": "SECURITY_SCANNER_BOT",
+          "method": "GET",
+          "uri": "/wp-content/plugins/neoncore-themes/O/SrHD3odefault.php?p=",
+          "reason": "Tespit edilen tarayıcı bot: go-http-client",
+          "user_agent": "Go-http-client/1.1",
+          "signature": null
+        }
+      ]
+    },
+    {
+      "ip": "34.61.23.52",
+      "status": "blacklisted",
+      "severity": "high",
+      "total_blocked_requests": 9,
+      "first_seen": "2026-09-04 10:12:57",
+      "last_seen": "2026-09-04 10:12:58",
+      "attack_types": [
+        "CMS_PROBING_ATTACK"
+      ],
+      "reasons": [
+        "Yetkisiz yol / CMS taraması (/wp-includes)"
+      ],
+      "targeted_uris": [
+        "/2019/wp-includes/wlwmanifest.xml",
+        "/2020/wp-includes/wlwmanifest.xml",
+        "/2021/wp-includes/wlwmanifest.xml",
+        "/cms/wp-includes/wlwmanifest.xml",
+        "/shop/wp-includes/wlwmanifest.xml",
+        "/site/wp-includes/wlwmanifest.xml",
+        "/test/wp-includes/wlwmanifest.xml",
+        "/wp/wp-includes/wlwmanifest.xml",
+        "/wp1/wp-includes/wlwmanifest.xml"
+      ],
+      "user_agents": [
+        "/2019/wp-includes/wlwmanifest.xml",
+        "/2020/wp-includes/wlwmanifest.xml",
+        "/2021/wp-includes/wlwmanifest.xml",
+        "/cms/wp-includes/wlwmanifest.xml",
+        "/shop/wp-includes/wlwmanifest.xml",
+        "/site/wp-includes/wlwmanifest.xml",
+        "/test/wp-includes/wlwmanifest.xml",
+        "/wp/wp-includes/wlwmanifest.xml",
+        "/wp1/wp-includes/wlwmanifest.xml"
+      ],
+      "events": [
+        {
+          "timestamp": "2026-09-04 10:12:58",
+          "attack_type": "CMS_PROBING_ATTACK",
+          "method": "GET",
+          "uri": "/cms/wp-includes/wlwmanifest.xml",
+          "reason": "Yetkisiz yol / CMS taraması (/wp-includes)",
+          "user_agent": "/cms/wp-includes/wlwmanifest.xml",
+          "signature": null
+        },
+        {
+          "timestamp": "2026-09-04 10:12:58",
+          "attack_type": "CMS_PROBING_ATTACK",
+          "method": "GET",
+          "uri": "/site/wp-includes/wlwmanifest.xml",
+          "reason": "Yetkisiz yol / CMS taraması (/wp-includes)",
+          "user_agent": "/site/wp-includes/wlwmanifest.xml",
+          "signature": null
+        },
+        {
+          "timestamp": "2026-09-04 10:12:58",
+          "attack_type": "CMS_PROBING_ATTACK",
+          "method": "GET",
+          "uri": "/test/wp-includes/wlwmanifest.xml",
+          "reason": "Yetkisiz yol / CMS taraması (/wp-includes)",
+          "user_agent": "/test/wp-includes/wlwmanifest.xml",
+          "signature": null
+        },
+        {
+          "timestamp": "2026-09-04 10:12:57",
+          "attack_type": "CMS_PROBING_ATTACK",
+          "method": "GET",
+          "uri": "/wp1/wp-includes/wlwmanifest.xml",
+          "reason": "Yetkisiz yol / CMS taraması (/wp-includes)",
+          "user_agent": "/wp1/wp-includes/wlwmanifest.xml",
+          "signature": null
+        },
+        {
+          "timestamp": "2026-09-04 10:12:57",
+          "attack_type": "CMS_PROBING_ATTACK",
+          "method": "GET",
+          "uri": "/shop/wp-includes/wlwmanifest.xml",
+          "reason": "Yetkisiz yol / CMS taraması (/wp-includes)",
+          "user_agent": "/shop/wp-includes/wlwmanifest.xml",
+          "signature": null
+        },
+        {
+          "timestamp": "2026-09-04 10:12:57",
+          "attack_type": "CMS_PROBING_ATTACK",
+          "method": "GET",
+          "uri": "/2021/wp-includes/wlwmanifest.xml",
+          "reason": "Yetkisiz yol / CMS taraması (/wp-includes)",
+          "user_agent": "/2021/wp-includes/wlwmanifest.xml",
+          "signature": null
+        },
+        {
+          "timestamp": "2026-09-04 10:12:57",
+          "attack_type": "CMS_PROBING_ATTACK",
+          "method": "GET",
+          "uri": "/2019/wp-includes/wlwmanifest.xml",
+          "reason": "Yetkisiz yol / CMS taraması (/wp-includes)",
+          "user_agent": "/2019/wp-includes/wlwmanifest.xml",
+          "signature": null
+        },
+        {
+          "timestamp": "2026-09-04 10:12:57",
+          "attack_type": "CMS_PROBING_ATTACK",
+          "method": "GET",
+          "uri": "/2020/wp-includes/wlwmanifest.xml",
+          "reason": "Yetkisiz yol / CMS taraması (/wp-includes)",
+          "user_agent": "/2020/wp-includes/wlwmanifest.xml",
+          "signature": null
+        },
+        {
+          "timestamp": "2026-09-04 10:12:57",
+          "attack_type": "CMS_PROBING_ATTACK",
+          "method": "GET",
+          "uri": "/wp/wp-includes/wlwmanifest.xml",
+          "reason": "Yetkisiz yol / CMS taraması (/wp-includes)",
+          "user_agent": "/wp/wp-includes/wlwmanifest.xml",
+          "signature": null
+        }
+      ]
+    },
+    {
+      "ip": "54.226.26.241",
+      "status": "blacklisted",
+      "severity": "high",
+      "total_blocked_requests": 5,
+      "first_seen": "2026-10-16 23:03:24",
+      "last_seen": "2026-11-06 23:05:56",
+      "attack_types": [
+        "SECURITY_SCANNER_BOT"
+      ],
+      "reasons": [
+        "Tespit edilen tarayıcı bot: go-http-client"
+      ],
+      "targeted_uris": [
+        "/"
+      ],
+      "user_agents": [
+        "Go-http-client/1.1"
+      ],
+      "events": [
+        {
+          "timestamp": "2026-11-06 23:05:56",
+          "attack_type": "SECURITY_SCANNER_BOT",
+          "method": "GET",
+          "uri": "/",
+          "reason": "Tespit edilen tarayıcı bot: go-http-client",
+          "user_agent": "Go-http-client/1.1",
+          "signature": "7e3be4e15c9ff8f2"
+        },
+        {
+          "timestamp": "2026-10-24 00:47:29",
+          "attack_type": "SECURITY_SCANNER_BOT",
+          "method": "GET",
+          "uri": "/",
+          "reason": "Tespit edilen tarayıcı bot: go-http-client",
+          "user_agent": "Go-http-client/1.1",
+          "signature": null
+        },
+        {
+          "timestamp": "2026-10-24 00:47:24",
+          "attack_type": "SECURITY_SCANNER_BOT",
+          "method": "GET",
+          "uri": "/",
+          "reason": "Tespit edilen tarayıcı bot: go-http-client",
+          "user_agent": "Go-http-client/1.1",
+          "signature": null
+        },
+        {
+          "timestamp": "2026-10-16 23:03:29",
+          "attack_type": "SECURITY_SCANNER_BOT",
+          "method": "GET",
+          "uri": "/",
+          "reason": "Tespit edilen tarayıcı bot: go-http-client",
+          "user_agent": "Go-http-client/1.1",
+          "signature": null
+        },
+        {
+          "timestamp": "2026-10-16 23:03:24",
+          "attack_type": "SECURITY_SCANNER_BOT",
+          "method": "GET",
+          "uri": "/",
+          "reason": "Tespit edilen tarayıcı bot: go-http-client",
+          "user_agent": "Go-http-client/1.1",
+          "signature": null
+        }
+      ]
+    },
+    {
+      "ip": "3.94.137.21",
+      "status": "blacklisted",
+      "severity": "high",
+      "total_blocked_requests": 4,
+      "first_seen": "2026-10-02 23:02:33",
+      "last_seen": "2026-10-30 23:05:10",
+      "attack_types": [
+        "SECURITY_SCANNER_BOT"
+      ],
+      "reasons": [
+        "Tespit edilen tarayıcı bot: go-http-client"
+      ],
+      "targeted_uris": [
+        "/"
+      ],
+      "user_agents": [
+        "Go-http-client/1.1"
+      ],
+      "events": [
+        {
+          "timestamp": "2026-10-30 23:05:10",
+          "attack_type": "SECURITY_SCANNER_BOT",
+          "method": "GET",
+          "uri": "/",
+          "reason": "Tespit edilen tarayıcı bot: go-http-client",
+          "user_agent": "Go-http-client/1.1",
+          "signature": null
+        },
+        {
+          "timestamp": "2026-10-30 23:05:06",
+          "attack_type": "SECURITY_SCANNER_BOT",
+          "method": "GET",
+          "uri": "/",
+          "reason": "Tespit edilen tarayıcı bot: go-http-client",
+          "user_agent": "Go-http-client/1.1",
+          "signature": null
+        },
+        {
+          "timestamp": "2026-10-02 23:02:34",
+          "attack_type": "SECURITY_SCANNER_BOT",
+          "method": "GET",
+          "uri": "/",
+          "reason": "Tespit edilen tarayıcı bot: go-http-client",
+          "user_agent": "Go-http-client/1.1",
+          "signature": null
+        },
+        {
+          "timestamp": "2026-10-02 23:02:33",
+          "attack_type": "SECURITY_SCANNER_BOT",
+          "method": "GET",
+          "uri": "/",
+          "reason": "Tespit edilen tarayıcı bot: go-http-client",
+          "user_agent": "Go-http-client/1.1",
+          "signature": null
+        }
+      ]
+    },
+    {
+      "ip": "104.206.93.38",
+      "status": "blacklisted",
+      "severity": "medium",
+      "total_blocked_requests": 2,
+      "first_seen": "2026-09-21 07:48:19",
+      "last_seen": "2026-09-21 07:48:20",
+      "attack_types": [
+        "SECURITY_SCANNER_BOT"
+      ],
+      "reasons": [
+        "Tespit edilen tarayıcı bot: python-requests"
+      ],
+      "targeted_uris": [
+        "/"
+      ],
+      "user_agents": [
+        "python-requests/2.34.2"
+      ],
+      "events": [
+        {
+          "timestamp": "2026-09-21 07:48:20",
+          "attack_type": "SECURITY_SCANNER_BOT",
+          "method": "HEAD",
+          "uri": "/",
+          "reason": "Tespit edilen tarayıcı bot: python-requests",
+          "user_agent": "python-requests/2.34.2",
+          "signature": null
+        },
+        {
+          "timestamp": "2026-09-21 07:48:19",
+          "attack_type": "SECURITY_SCANNER_BOT",
+          "method": "HEAD",
+          "uri": "/",
+          "reason": "Tespit edilen tarayıcı bot: python-requests",
+          "user_agent": "python-requests/2.34.2",
+          "signature": null
+        }
+      ]
+    },
+    {
+      "ip": "150.230.189.166",
+      "status": "blacklisted",
+      "severity": "medium",
+      "total_blocked_requests": 2,
+      "first_seen": "2026-11-13 18:35:28",
+      "last_seen": "2026-11-29 10:57:21",
+      "attack_types": [
+        "SECURITY_SCANNER_BOT"
+      ],
+      "reasons": [
+        "Tespit edilen tarayıcı bot: go-http-client"
+      ],
+      "targeted_uris": [
+        "/"
+      ],
+      "user_agents": [
+        "Go-http-client/1.1"
+      ],
+      "events": [
+        {
+          "timestamp": "2026-11-29 10:57:21",
+          "attack_type": "SECURITY_SCANNER_BOT",
+          "method": "GET",
+          "uri": "/",
+          "reason": "Tespit edilen tarayıcı bot: go-http-client",
+          "user_agent": "Go-http-client/1.1",
+          "signature": "2f802a7625e80580"
+        },
+        {
+          "timestamp": "2026-11-13 18:35:28",
+          "attack_type": "SECURITY_SCANNER_BOT",
+          "method": "GET",
+          "uri": "/",
+          "reason": "Tespit edilen tarayıcı bot: go-http-client",
+          "user_agent": "Go-http-client/1.1",
+          "signature": "abfa554105d32643"
+        }
+      ]
+    },
+    {
+      "ip": "152.42.240.206",
+      "status": "blacklisted",
+      "severity": "medium",
+      "total_blocked_requests": 2,
+      "first_seen": "2026-09-12 08:59:17",
+      "last_seen": "2026-09-12 09:00:00",
+      "attack_types": [
+        "CMS_PROBING_ATTACK"
+      ],
+      "reasons": [
+        "Yetkisiz yol / CMS taraması (/wp-admin)"
+      ],
+      "targeted_uris": [
+        "/wp-admin/css/"
+      ],
+      "user_agents": [
+        "/wp-admin/css/"
+      ],
+      "events": [
+        {
+          "timestamp": "2026-09-12 09:00:00",
+          "attack_type": "CMS_PROBING_ATTACK",
+          "method": "GET",
+          "uri": "/wp-admin/css/",
+          "reason": "Yetkisiz yol / CMS taraması (/wp-admin)",
+          "user_agent": "/wp-admin/css/",
+          "signature": null
+        },
+        {
+          "timestamp": "2026-09-12 08:59:17",
+          "attack_type": "CMS_PROBING_ATTACK",
+          "method": "GET",
+          "uri": "/wp-admin/css/",
+          "reason": "Yetkisiz yol / CMS taraması (/wp-admin)",
+          "user_agent": "/wp-admin/css/",
+          "signature": null
+        }
+      ]
+    },
+    {
+      "ip": "157.151.244.160",
+      "status": "blacklisted",
+      "severity": "medium",
+      "total_blocked_requests": 2,
+      "first_seen": "2026-11-20 10:53:54",
+      "last_seen": "2026-11-28 10:56:37",
+      "attack_types": [
+        "SECURITY_SCANNER_BOT"
+      ],
+      "reasons": [
+        "Tespit edilen tarayıcı bot: go-http-client"
+      ],
+      "targeted_uris": [
+        "/"
+      ],
+      "user_agents": [
+        "Go-http-client/1.1"
+      ],
+      "events": [
+        {
+          "timestamp": "2026-11-28 10:56:37",
+          "attack_type": "SECURITY_SCANNER_BOT",
+          "method": "GET",
+          "uri": "/",
+          "reason": "Tespit edilen tarayıcı bot: go-http-client",
+          "user_agent": "Go-http-client/1.1",
+          "signature": "1710696f5ae0db22"
+        },
+        {
+          "timestamp": "2026-11-20 10:53:54",
+          "attack_type": "SECURITY_SCANNER_BOT",
+          "method": "GET",
+          "uri": "/",
+          "reason": "Tespit edilen tarayıcı bot: go-http-client",
+          "user_agent": "Go-http-client/1.1",
+          "signature": "76381bd80c5890f1"
+        }
+      ]
+    },
+    {
+      "ip": "34.124.228.234",
+      "status": "blacklisted",
+      "severity": "high",
+      "total_blocked_requests": 2,
+      "first_seen": "2026-10-03 17:37:04",
+      "last_seen": "2026-10-03 17:37:07",
+      "attack_types": [
+        "CMS_PROBING_ATTACK"
+      ],
+      "reasons": [
+        "Yetkisiz yol / CMS taraması (/.git)"
+      ],
+      "targeted_uris": [
+        "/.git/config"
+      ],
+      "user_agents": [
+        "/.git/config"
+      ],
+      "events": [
+        {
+          "timestamp": "2026-10-03 17:37:07",
+          "attack_type": "CMS_PROBING_ATTACK",
+          "method": "GET",
+          "uri": "/.git/config",
+          "reason": "Yetkisiz yol / CMS taraması (/.git)",
+          "user_agent": "/.git/config",
+          "signature": null
+        },
+        {
+          "timestamp": "2026-10-03 17:37:04",
+          "attack_type": "CMS_PROBING_ATTACK",
+          "method": "GET",
+          "uri": "/.git/config",
+          "reason": "Yetkisiz yol / CMS taraması (/.git)",
+          "user_agent": "/.git/config",
+          "signature": null
+        }
+      ]
+    },
+    {
+      "ip": "44.227.127.2",
+      "status": "blacklisted",
+      "severity": "medium",
+      "total_blocked_requests": 2,
+      "first_seen": "2026-09-06 04:22:22",
+      "last_seen": "2026-09-06 04:22:22",
+      "attack_types": [
+        "SECURITY_SCANNER_BOT"
+      ],
+      "reasons": [
+        "Tespit edilen tarayıcı bot: go-http-client"
+      ],
+      "targeted_uris": [
+        "/"
+      ],
+      "user_agents": [
+        "Go-http-client/2.0"
+      ],
+      "events": [
+        {
+          "timestamp": "2026-09-06 04:22:22",
+          "attack_type": "SECURITY_SCANNER_BOT",
+          "method": "GET",
+          "uri": "/",
+          "reason": "Tespit edilen tarayıcı bot: go-http-client",
+          "user_agent": "Go-http-client/2.0",
+          "signature": null
+        },
+        {
+          "timestamp": "2026-09-06 04:22:22",
+          "attack_type": "SECURITY_SCANNER_BOT",
+          "method": "GET",
+          "uri": "/",
+          "reason": "Tespit edilen tarayıcı bot: go-http-client",
+          "user_agent": "Go-http-client/2.0",
+          "signature": null
+        }
+      ]
+    },
+    {
+      "ip": "50.2.108.114",
+      "status": "blacklisted",
+      "severity": "medium",
+      "total_blocked_requests": 2,
+      "first_seen": "2026-09-27 11:28:11",
+      "last_seen": "2026-09-27 11:28:12",
+      "attack_types": [
+        "SECURITY_SCANNER_BOT"
+      ],
+      "reasons": [
+        "Tespit edilen tarayıcı bot: python-requests"
+      ],
+      "targeted_uris": [
+        "/"
+      ],
+      "user_agents": [
+        "python-requests/2.34.2"
+      ],
+      "events": [
+        {
+          "timestamp": "2026-09-27 11:28:12",
+          "attack_type": "SECURITY_SCANNER_BOT",
+          "method": "HEAD",
+          "uri": "/",
+          "reason": "Tespit edilen tarayıcı bot: python-requests",
+          "user_agent": "python-requests/2.34.2",
+          "signature": null
+        },
+        {
+          "timestamp": "2026-09-27 11:28:11",
+          "attack_type": "SECURITY_SCANNER_BOT",
+          "method": "HEAD",
+          "uri": "/",
+          "reason": "Tespit edilen tarayıcı bot: python-requests",
+          "user_agent": "python-requests/2.34.2",
+          "signature": null
+        }
+      ]
+    },
+    {
+      "ip": "78.108.218.123",
+      "status": "blacklisted",
+      "severity": "medium",
+      "total_blocked_requests": 2,
+      "first_seen": "2026-09-13 11:47:53",
+      "last_seen": "2026-09-13 11:47:53",
+      "attack_types": [
+        "SECURITY_SCANNER_BOT"
+      ],
+      "reasons": [
+        "Tespit edilen tarayıcı bot: python-requests"
+      ],
+      "targeted_uris": [
+        "/"
+      ],
+      "user_agents": [
+        "python-requests/2.34.2"
+      ],
+      "events": [
+        {
+          "timestamp": "2026-09-13 11:47:53",
+          "attack_type": "SECURITY_SCANNER_BOT",
+          "method": "HEAD",
+          "uri": "/",
+          "reason": "Tespit edilen tarayıcı bot: python-requests",
+          "user_agent": "python-requests/2.34.2",
+          "signature": null
+        },
+        {
+          "timestamp": "2026-09-13 11:47:53",
+          "attack_type": "SECURITY_SCANNER_BOT",
+          "method": "HEAD",
+          "uri": "/",
+          "reason": "Tespit edilen tarayıcı bot: python-requests",
+          "user_agent": "python-requests/2.34.2",
+          "signature": null
+        }
+      ]
+    },
+    {
+      "ip": "104.234.53.243",
+      "status": "blacklisted",
+      "severity": "low",
+      "total_blocked_requests": 1,
+      "first_seen": "2026-10-21 21:28:22",
+      "last_seen": "2026-10-21 21:28:22",
+      "attack_types": [
+        "CMS_PROBING_ATTACK"
+      ],
+      "reasons": [
+        "Yetkisiz yol / CMS taraması (/wp-login.php)"
+      ],
+      "targeted_uris": [
+        "/wp-login.php"
+      ],
+      "user_agents": [
+        "/wp-login.php"
+      ],
+      "events": [
+        {
+          "timestamp": "2026-10-21 21:28:22",
+          "attack_type": "CMS_PROBING_ATTACK",
+          "method": "GET",
+          "uri": "/wp-login.php",
+          "reason": "Yetkisiz yol / CMS taraması (/wp-login.php)",
+          "user_agent": "/wp-login.php",
+          "signature": null
+        }
+      ]
+    },
+    {
+      "ip": "128.1.223.181",
+      "status": "blacklisted",
+      "severity": "low",
+      "total_blocked_requests": 1,
+      "first_seen": "2026-11-26 21:40:52",
+      "last_seen": "2026-11-26 21:40:52",
+      "attack_types": [
+        "CMS_PROBING_ATTACK"
+      ],
+      "reasons": [
+        "Yetkisiz yol / CMS taraması (/wp-login.php)"
+      ],
+      "targeted_uris": [
+        "/wp-login.php"
+      ],
+      "user_agents": [
+        "Mozilla/5.0"
+      ],
+      "events": [
+        {
+          "timestamp": "2026-11-26 21:40:52",
+          "attack_type": "CMS_PROBING_ATTACK",
+          "method": "GET",
+          "uri": "/wp-login.php",
+          "reason": "Yetkisiz yol / CMS taraması (/wp-login.php)",
+          "user_agent": "Mozilla/5.0",
+          "signature": "2b1d7c0a289675bc"
+        }
+      ]
+    },
+    {
+      "ip": "128.1.223.200",
+      "status": "blacklisted",
+      "severity": "low",
+      "total_blocked_requests": 1,
+      "first_seen": "2026-10-15 09:53:04",
+      "last_seen": "2026-10-15 09:53:04",
+      "attack_types": [
+        "CMS_PROBING_ATTACK"
+      ],
+      "reasons": [
+        "Yetkisiz yol / CMS taraması (/wp-login.php)"
+      ],
+      "targeted_uris": [
+        "/wp-login.php"
+      ],
+      "user_agents": [
+        "/wp-login.php"
+      ],
+      "events": [
+        {
+          "timestamp": "2026-10-15 09:53:04",
+          "attack_type": "CMS_PROBING_ATTACK",
+          "method": "GET",
+          "uri": "/wp-login.php",
+          "reason": "Yetkisiz yol / CMS taraması (/wp-login.php)",
+          "user_agent": "/wp-login.php",
+          "signature": null
+        }
+      ]
+    },
+    {
+      "ip": "136.108.187.133",
+      "status": "blacklisted",
+      "severity": "low",
+      "total_blocked_requests": 1,
+      "first_seen": "2026-11-15 16:50:38",
+      "last_seen": "2026-11-15 16:50:38",
+      "attack_types": [
+        "CMS_PROBING_ATTACK"
+      ],
+      "reasons": [
+        "Yetkisiz yol / CMS taraması (/wp-includes)"
+      ],
+      "targeted_uris": [
+        "/wp-includes/js/jquery/jquery.js"
+      ],
+      "user_agents": [
+        "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_10_1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/39.0.2171.95 Safari/537.36"
+      ],
+      "events": [
+        {
+          "timestamp": "2026-11-15 16:50:38",
+          "attack_type": "CMS_PROBING_ATTACK",
+          "method": "GET",
+          "uri": "/wp-includes/js/jquery/jquery.js",
+          "reason": "Yetkisiz yol / CMS taraması (/wp-includes)",
+          "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_10_1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/39.0.2171.95 Safari/537.36",
+          "signature": "7029dd723ed5cafe"
+        }
+      ]
+    },
+    {
+      "ip": "136.113.110.186",
+      "status": "blacklisted",
+      "severity": "low",
+      "total_blocked_requests": 1,
+      "first_seen": "2026-10-14 15:39:44",
+      "last_seen": "2026-10-14 15:39:44",
+      "attack_types": [
+        "CMS_PROBING_ATTACK"
+      ],
+      "reasons": [
+        "Yetkisiz yol / CMS taraması (/wp-includes)"
+      ],
+      "targeted_uris": [
+        "/wp-includes/js/jquery/jquery.js"
+      ],
+      "user_agents": [
+        "/wp-includes/js/jquery/jquery.js"
+      ],
+      "events": [
+        {
+          "timestamp": "2026-10-14 15:39:44",
+          "attack_type": "CMS_PROBING_ATTACK",
+          "method": "GET",
+          "uri": "/wp-includes/js/jquery/jquery.js",
+          "reason": "Yetkisiz yol / CMS taraması (/wp-includes)",
+          "user_agent": "/wp-includes/js/jquery/jquery.js",
+          "signature": null
+        }
+      ]
+    },
+    {
+      "ip": "136.65.113.94",
+      "status": "blacklisted",
+      "severity": "low",
+      "total_blocked_requests": 1,
+      "first_seen": "2026-09-29 14:45:05",
+      "last_seen": "2026-09-29 14:45:05",
+      "attack_types": [
+        "CMS_PROBING_ATTACK"
+      ],
+      "reasons": [
+        "Yetkisiz yol / CMS taraması (/wp-includes)"
+      ],
+      "targeted_uris": [
+        "/wp-includes/js/jquery/jquery.js"
+      ],
+      "user_agents": [
+        "/wp-includes/js/jquery/jquery.js"
+      ],
+      "events": [
+        {
+          "timestamp": "2026-09-29 14:45:05",
+          "attack_type": "CMS_PROBING_ATTACK",
+          "method": "GET",
+          "uri": "/wp-includes/js/jquery/jquery.js",
+          "reason": "Yetkisiz yol / CMS taraması (/wp-includes)",
+          "user_agent": "/wp-includes/js/jquery/jquery.js",
+          "signature": null
+        }
+      ]
+    },
+    {
+      "ip": "136.67.158.178",
+      "status": "blacklisted",
+      "severity": "low",
+      "total_blocked_requests": 1,
+      "first_seen": "2026-09-22 13:01:19",
+      "last_seen": "2026-09-22 13:01:19",
+      "attack_types": [
+        "CMS_PROBING_ATTACK"
+      ],
+      "reasons": [
+        "Yetkisiz yol / CMS taraması (/wp-includes)"
+      ],
+      "targeted_uris": [
+        "/wp-includes/js/jquery/jquery.js"
+      ],
+      "user_agents": [
+        "/wp-includes/js/jquery/jquery.js"
+      ],
+      "events": [
+        {
+          "timestamp": "2026-09-22 13:01:19",
+          "attack_type": "CMS_PROBING_ATTACK",
+          "method": "GET",
+          "uri": "/wp-includes/js/jquery/jquery.js",
+          "reason": "Yetkisiz yol / CMS taraması (/wp-includes)",
+          "user_agent": "/wp-includes/js/jquery/jquery.js",
+          "signature": null
+        }
+      ]
+    },
+    {
+      "ip": "136.70.110.66",
+      "status": "blacklisted",
+      "severity": "low",
+      "total_blocked_requests": 1,
+      "first_seen": "2026-09-07 19:30:49",
+      "last_seen": "2026-09-07 19:30:49",
+      "attack_types": [
+        "CMS_PROBING_ATTACK"
+      ],
+      "reasons": [
+        "Yetkisiz yol / CMS taraması (/wp-includes)"
+      ],
+      "targeted_uris": [
+        "/wp-includes/js/jquery/jquery.js"
+      ],
+      "user_agents": [
+        "/wp-includes/js/jquery/jquery.js"
+      ],
+      "events": [
+        {
+          "timestamp": "2026-09-07 19:30:49",
+          "attack_type": "CMS_PROBING_ATTACK",
+          "method": "GET",
+          "uri": "/wp-includes/js/jquery/jquery.js",
+          "reason": "Yetkisiz yol / CMS taraması (/wp-includes)",
+          "user_agent": "/wp-includes/js/jquery/jquery.js",
+          "signature": null
+        }
+      ]
+    },
+    {
+      "ip": "136.90.74.16",
+      "status": "blacklisted",
+      "severity": "low",
+      "total_blocked_requests": 1,
+      "first_seen": "2026-09-27 13:58:25",
+      "last_seen": "2026-09-27 13:58:25",
+      "attack_types": [
+        "CMS_PROBING_ATTACK"
+      ],
+      "reasons": [
+        "Yetkisiz yol / CMS taraması (/wp-includes)"
+      ],
+      "targeted_uris": [
+        "/wp-includes/js/jquery/jquery.js"
+      ],
+      "user_agents": [
+        "/wp-includes/js/jquery/jquery.js"
+      ],
+      "events": [
+        {
+          "timestamp": "2026-09-27 13:58:25",
+          "attack_type": "CMS_PROBING_ATTACK",
+          "method": "GET",
+          "uri": "/wp-includes/js/jquery/jquery.js",
+          "reason": "Yetkisiz yol / CMS taraması (/wp-includes)",
+          "user_agent": "/wp-includes/js/jquery/jquery.js",
+          "signature": null
+        }
+      ]
+    },
+    {
+      "ip": "138.197.159.118",
+      "status": "blacklisted",
+      "severity": "low",
+      "total_blocked_requests": 1,
+      "first_seen": "2026-11-29 11:09:34",
+      "last_seen": "2026-11-29 11:09:34",
+      "attack_types": [
+        "CMS_PROBING_ATTACK"
+      ],
+      "reasons": [
+        "Yetkisiz yol / CMS taraması (/wp-login.php)"
+      ],
+      "targeted_uris": [
+        "/wp-login.php"
+      ],
+      "user_agents": [
+        "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+      ],
+      "events": [
+        {
+          "timestamp": "2026-11-29 11:09:34",
+          "attack_type": "CMS_PROBING_ATTACK",
+          "method": "GET",
+          "uri": "/wp-login.php",
+          "reason": "Yetkisiz yol / CMS taraması (/wp-login.php)",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+          "signature": "c8ed0e580bfabf99"
+        }
+      ]
+    },
+    {
+      "ip": "139.99.220.168",
+      "status": "blacklisted",
+      "severity": "low",
+      "total_blocked_requests": 1,
+      "first_seen": "2026-11-18 23:12:45",
+      "last_seen": "2026-11-18 23:12:45",
+      "attack_types": [
+        "CMS_PROBING_ATTACK"
+      ],
+      "reasons": [
+        "Yetkisiz yol / CMS taraması (/wp-content)"
+      ],
+      "targeted_uris": [
+        "/wp-content/plugins/plugins/cache.php"
+      ],
+      "user_agents": [
+        "Mozlila/5.0 (Linux; Android 7.0; SM-G892A Bulid/NRD90M; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/60.0.3112.107 Moblie Safari/537.36"
+      ],
+      "events": [
+        {
+          "timestamp": "2026-11-18 23:12:45",
+          "attack_type": "CMS_PROBING_ATTACK",
+          "method": "GET",
+          "uri": "/wp-content/plugins/plugins/cache.php",
+          "reason": "Yetkisiz yol / CMS taraması (/wp-content)",
+          "user_agent": "Mozlila/5.0 (Linux; Android 7.0; SM-G892A Bulid/NRD90M; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/60.0.3112.107 Moblie Safari/537.36",
+          "signature": "c6b537285dddf5dc"
+        }
+      ]
+    },
+    {
+      "ip": "141.148.82.126",
+      "status": "blacklisted",
+      "severity": "low",
+      "total_blocked_requests": 1,
+      "first_seen": "2026-11-25 18:54:31",
+      "last_seen": "2026-11-25 18:54:31",
+      "attack_types": [
+        "SECURITY_SCANNER_BOT"
+      ],
+      "reasons": [
+        "Tespit edilen tarayıcı bot: go-http-client"
+      ],
+      "targeted_uris": [
+        "/"
+      ],
+      "user_agents": [
+        "Go-http-client/1.1"
+      ],
+      "events": [
+        {
+          "timestamp": "2026-11-25 18:54:31",
+          "attack_type": "SECURITY_SCANNER_BOT",
+          "method": "GET",
+          "uri": "/",
+          "reason": "Tespit edilen tarayıcı bot: go-http-client",
+          "user_agent": "Go-http-client/1.1",
+          "signature": "039f31cc79584a35"
+        }
+      ]
+    },
+    {
+      "ip": "143.110.215.137",
+      "status": "blacklisted",
+      "severity": "low",
+      "total_blocked_requests": 1,
+      "first_seen": "2026-09-08 10:48:39",
+      "last_seen": "2026-09-08 10:48:39",
+      "attack_types": [
+        "CMS_PROBING_ATTACK"
+      ],
+      "reasons": [
+        "Yetkisiz yol / CMS taraması (/wp-login.php)"
+      ],
+      "targeted_uris": [
+        "/wp-login.php"
+      ],
+      "user_agents": [
+        "/wp-login.php"
+      ],
+      "events": [
+        {
+          "timestamp": "2026-09-08 10:48:39",
+          "attack_type": "CMS_PROBING_ATTACK",
+          "method": "GET",
+          "uri": "/wp-login.php",
+          "reason": "Yetkisiz yol / CMS taraması (/wp-login.php)",
+          "user_agent": "/wp-login.php",
+          "signature": null
+        }
+      ]
+    },
+    {
+      "ip": "187.40.246.9",
+      "status": "blacklisted",
+      "severity": "low",
+      "total_blocked_requests": 1,
+      "first_seen": "2026-09-21 03:49:53",
+      "last_seen": "2026-09-21 03:49:53",
+      "attack_types": [
+        "CMS_PROBING_ATTACK"
+      ],
+      "reasons": [
+        "Yetkisiz yol / CMS taraması (/wp-login.php)"
+      ],
+      "targeted_uris": [
+        "/wp-login.php"
+      ],
+      "user_agents": [
+        "/wp-login.php"
+      ],
+      "events": [
+        {
+          "timestamp": "2026-09-21 03:49:53",
+          "attack_type": "CMS_PROBING_ATTACK",
+          "method": "GET",
+          "uri": "/wp-login.php",
+          "reason": "Yetkisiz yol / CMS taraması (/wp-login.php)",
+          "user_agent": "/wp-login.php",
+          "signature": null
+        }
+      ]
+    },
+    {
+      "ip": "189.75.178.183",
+      "status": "blacklisted",
+      "severity": "low",
+      "total_blocked_requests": 1,
+      "first_seen": "2026-10-03 02:17:02",
+      "last_seen": "2026-10-03 02:17:02",
+      "attack_types": [
+        "CMS_PROBING_ATTACK"
+      ],
+      "reasons": [
+        "Yetkisiz yol / CMS taraması (/wp-login.php)"
+      ],
+      "targeted_uris": [
+        "/wp-login.php"
+      ],
+      "user_agents": [
+        "/wp-login.php"
+      ],
+      "events": [
+        {
+          "timestamp": "2026-10-03 02:17:02",
+          "attack_type": "CMS_PROBING_ATTACK",
+          "method": "GET",
+          "uri": "/wp-login.php",
+          "reason": "Yetkisiz yol / CMS taraması (/wp-login.php)",
+          "user_agent": "/wp-login.php",
+          "signature": null
+        }
+      ]
+    },
+    {
+      "ip": "209.87.164.207",
+      "status": "blacklisted",
+      "severity": "high",
+      "total_blocked_requests": 1,
+      "first_seen": "2026-09-15 12:57:17",
+      "last_seen": "2026-09-15 12:57:17",
+      "attack_types": [
+        "CMS_PROBING_ATTACK"
+      ],
+      "reasons": [
+        "Yetkisiz yol / CMS taraması (/.env)"
+      ],
+      "targeted_uris": [
+        "/.env"
+      ],
+      "user_agents": [
+        "/.env"
+      ],
+      "events": [
+        {
+          "timestamp": "2026-09-15 12:57:17",
+          "attack_type": "CMS_PROBING_ATTACK",
+          "method": "GET",
+          "uri": "/.env",
+          "reason": "Yetkisiz yol / CMS taraması (/.env)",
+          "user_agent": "/.env",
+          "signature": null
+        }
+      ]
+    },
+    {
+      "ip": "216.24.219.100",
+      "status": "blacklisted",
+      "severity": "low",
+      "total_blocked_requests": 1,
+      "first_seen": "2026-11-06 01:43:12",
+      "last_seen": "2026-11-06 01:43:12",
+      "attack_types": [
+        "CMS_PROBING_ATTACK"
+      ],
+      "reasons": [
+        "Yetkisiz yol / CMS taraması (/wp-login.php)"
+      ],
+      "targeted_uris": [
+        "/wp-login.php"
+      ],
+      "user_agents": [
+        "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/129.0.0.0 Safari/537.36"
+      ],
+      "events": [
+        {
+          "timestamp": "2026-11-06 01:43:12",
+          "attack_type": "CMS_PROBING_ATTACK",
+          "method": "GET",
+          "uri": "/wp-login.php",
+          "reason": "Yetkisiz yol / CMS taraması (/wp-login.php)",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/129.0.0.0 Safari/537.36",
+          "signature": "5eb568a1968ac10f"
+        }
+      ]
+    },
+    {
+      "ip": "34.138.110.89",
+      "status": "blacklisted",
+      "severity": "low",
+      "total_blocked_requests": 1,
+      "first_seen": "2026-09-28 20:58:05",
+      "last_seen": "2026-09-28 20:58:05",
+      "attack_types": [
+        "CMS_PROBING_ATTACK"
+      ],
+      "reasons": [
+        "Yetkisiz yol / CMS taraması (/wp-includes)"
+      ],
+      "targeted_uris": [
+        "/wp-includes/js/jquery/jquery.js"
+      ],
+      "user_agents": [
+        "/wp-includes/js/jquery/jquery.js"
+      ],
+      "events": [
+        {
+          "timestamp": "2026-09-28 20:58:05",
+          "attack_type": "CMS_PROBING_ATTACK",
+          "method": "GET",
+          "uri": "/wp-includes/js/jquery/jquery.js",
+          "reason": "Yetkisiz yol / CMS taraması (/wp-includes)",
+          "user_agent": "/wp-includes/js/jquery/jquery.js",
+          "signature": null
+        }
+      ]
+    },
+    {
+      "ip": "34.148.249.75",
+      "status": "blacklisted",
+      "severity": "high",
+      "total_blocked_requests": 1,
+      "first_seen": "2026-10-25 20:16:03",
+      "last_seen": "2026-10-25 20:16:03",
+      "attack_types": [
+        "CMS_PROBING_ATTACK"
+      ],
+      "reasons": [
+        "Yetkisiz yol / CMS taraması (/.git)"
+      ],
+      "targeted_uris": [
+        "/.git/config"
+      ],
+      "user_agents": [
+        "/.git/config"
+      ],
+      "events": [
+        {
+          "timestamp": "2026-10-25 20:16:03",
+          "attack_type": "CMS_PROBING_ATTACK",
+          "method": "GET",
+          "uri": "/.git/config",
+          "reason": "Yetkisiz yol / CMS taraması (/.git)",
+          "user_agent": "/.git/config",
+          "signature": null
+        }
+      ]
+    },
+    {
+      "ip": "34.178.238.215",
+      "status": "blacklisted",
+      "severity": "low",
+      "total_blocked_requests": 1,
+      "first_seen": "2026-09-23 16:07:23",
+      "last_seen": "2026-09-23 16:07:23",
+      "attack_types": [
+        "CMS_PROBING_ATTACK"
+      ],
+      "reasons": [
+        "Yetkisiz yol / CMS taraması (/wp-includes)"
+      ],
+      "targeted_uris": [
+        "/wp-includes/js/jquery/jquery.js"
+      ],
+      "user_agents": [
+        "/wp-includes/js/jquery/jquery.js"
+      ],
+      "events": [
+        {
+          "timestamp": "2026-09-23 16:07:23",
+          "attack_type": "CMS_PROBING_ATTACK",
+          "method": "GET",
+          "uri": "/wp-includes/js/jquery/jquery.js",
+          "reason": "Yetkisiz yol / CMS taraması (/wp-includes)",
+          "user_agent": "/wp-includes/js/jquery/jquery.js",
+          "signature": null
+        }
+      ]
+    },
+    {
+      "ip": "34.181.255.33",
+      "status": "blacklisted",
+      "severity": "low",
+      "total_blocked_requests": 1,
+      "first_seen": "2026-10-15 16:23:52",
+      "last_seen": "2026-10-15 16:23:52",
+      "attack_types": [
+        "CMS_PROBING_ATTACK"
+      ],
+      "reasons": [
+        "Yetkisiz yol / CMS taraması (/wp-includes)"
+      ],
+      "targeted_uris": [
+        "/wp-includes/js/jquery/jquery.js"
+      ],
+      "user_agents": [
+        "/wp-includes/js/jquery/jquery.js"
+      ],
+      "events": [
+        {
+          "timestamp": "2026-10-15 16:23:52",
+          "attack_type": "CMS_PROBING_ATTACK",
+          "method": "GET",
+          "uri": "/wp-includes/js/jquery/jquery.js",
+          "reason": "Yetkisiz yol / CMS taraması (/wp-includes)",
+          "user_agent": "/wp-includes/js/jquery/jquery.js",
+          "signature": null
+        }
+      ]
+    },
+    {
+      "ip": "34.182.31.22",
+      "status": "blacklisted",
+      "severity": "low",
+      "total_blocked_requests": 1,
+      "first_seen": "2026-11-11 16:00:37",
+      "last_seen": "2026-11-11 16:00:37",
+      "attack_types": [
+        "CMS_PROBING_ATTACK"
+      ],
+      "reasons": [
+        "Yetkisiz yol / CMS taraması (/wp-includes)"
+      ],
+      "targeted_uris": [
+        "/wp-includes/js/jquery/jquery.js"
+      ],
+      "user_agents": [
+        "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_10_1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/39.0.2171.95 Safari/537.36"
+      ],
+      "events": [
+        {
+          "timestamp": "2026-11-11 16:00:37",
+          "attack_type": "CMS_PROBING_ATTACK",
+          "method": "GET",
+          "uri": "/wp-includes/js/jquery/jquery.js",
+          "reason": "Yetkisiz yol / CMS taraması (/wp-includes)",
+          "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_10_1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/39.0.2171.95 Safari/537.36",
+          "signature": "847ce1b8d06f68e2"
+        }
+      ]
+    },
+    {
+      "ip": "34.187.206.154",
+      "status": "blacklisted",
+      "severity": "low",
+      "total_blocked_requests": 1,
+      "first_seen": "2026-09-08 13:30:24",
+      "last_seen": "2026-09-08 13:30:24",
+      "attack_types": [
+        "CMS_PROBING_ATTACK"
+      ],
+      "reasons": [
+        "Yetkisiz yol / CMS taraması (/wp-includes)"
+      ],
+      "targeted_uris": [
+        "/wp-includes/js/jquery/jquery.js"
+      ],
+      "user_agents": [
+        "/wp-includes/js/jquery/jquery.js"
+      ],
+      "events": [
+        {
+          "timestamp": "2026-09-08 13:30:24",
+          "attack_type": "CMS_PROBING_ATTACK",
+          "method": "GET",
+          "uri": "/wp-includes/js/jquery/jquery.js",
+          "reason": "Yetkisiz yol / CMS taraması (/wp-includes)",
+          "user_agent": "/wp-includes/js/jquery/jquery.js",
+          "signature": null
+        }
+      ]
+    },
+    {
+      "ip": "34.23.90.80",
+      "status": "blacklisted",
+      "severity": "low",
+      "total_blocked_requests": 1,
+      "first_seen": "2026-11-01 18:22:13",
+      "last_seen": "2026-11-01 18:22:13",
+      "attack_types": [
+        "CMS_PROBING_ATTACK"
+      ],
+      "reasons": [
+        "Yetkisiz yol / CMS taraması (/wp-includes)"
+      ],
+      "targeted_uris": [
+        "/wp-includes/js/jquery/jquery.js"
+      ],
+      "user_agents": [
+        "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_10_1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/39.0.2171.95 Safari/537.36"
+      ],
+      "events": [
+        {
+          "timestamp": "2026-11-01 18:22:13",
+          "attack_type": "CMS_PROBING_ATTACK",
+          "method": "GET",
+          "uri": "/wp-includes/js/jquery/jquery.js",
+          "reason": "Yetkisiz yol / CMS taraması (/wp-includes)",
+          "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_10_1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/39.0.2171.95 Safari/537.36",
+          "signature": "31b2b4bd5a24e293"
+        }
+      ]
+    },
+    {
+      "ip": "34.24.150.246",
+      "status": "blacklisted",
+      "severity": "low",
+      "total_blocked_requests": 1,
+      "first_seen": "2026-10-11 14:44:23",
+      "last_seen": "2026-10-11 14:44:23",
+      "attack_types": [
+        "CMS_PROBING_ATTACK"
+      ],
+      "reasons": [
+        "Yetkisiz yol / CMS taraması (/wp-includes)"
+      ],
+      "targeted_uris": [
+        "/wp-includes/js/jquery/jquery.js"
+      ],
+      "user_agents": [
+        "/wp-includes/js/jquery/jquery.js"
+      ],
+      "events": [
+        {
+          "timestamp": "2026-10-11 14:44:23",
+          "attack_type": "CMS_PROBING_ATTACK",
+          "method": "GET",
+          "uri": "/wp-includes/js/jquery/jquery.js",
+          "reason": "Yetkisiz yol / CMS taraması (/wp-includes)",
+          "user_agent": "/wp-includes/js/jquery/jquery.js",
+          "signature": null
+        }
+      ]
+    },
+    {
+      "ip": "34.26.31.255",
+      "status": "blacklisted",
+      "severity": "low",
+      "total_blocked_requests": 1,
+      "first_seen": "2026-11-05 18:02:13",
+      "last_seen": "2026-11-05 18:02:13",
+      "attack_types": [
+        "CMS_PROBING_ATTACK"
+      ],
+      "reasons": [
+        "Yetkisiz yol / CMS taraması (/wp-includes)"
+      ],
+      "targeted_uris": [
+        "/wp-includes/js/jquery/jquery.js"
+      ],
+      "user_agents": [
+        "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_10_1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/39.0.2171.95 Safari/537.36"
+      ],
+      "events": [
+        {
+          "timestamp": "2026-11-05 18:02:13",
+          "attack_type": "CMS_PROBING_ATTACK",
+          "method": "GET",
+          "uri": "/wp-includes/js/jquery/jquery.js",
+          "reason": "Yetkisiz yol / CMS taraması (/wp-includes)",
+          "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_10_1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/39.0.2171.95 Safari/537.36",
+          "signature": "91229bcc07d9db8d"
+        }
+      ]
+    },
+    {
+      "ip": "34.53.217.213",
+      "status": "blacklisted",
+      "severity": "low",
+      "total_blocked_requests": 1,
+      "first_seen": "2026-09-06 13:32:52",
+      "last_seen": "2026-09-06 13:32:52",
+      "attack_types": [
+        "CMS_PROBING_ATTACK"
+      ],
+      "reasons": [
+        "Yetkisiz yol / CMS taraması (/wp-includes)"
+      ],
+      "targeted_uris": [
+        "/wp-includes/js/jquery/jquery.js"
+      ],
+      "user_agents": [
+        "/wp-includes/js/jquery/jquery.js"
+      ],
+      "events": [
+        {
+          "timestamp": "2026-09-06 13:32:52",
+          "attack_type": "CMS_PROBING_ATTACK",
+          "method": "GET",
+          "uri": "/wp-includes/js/jquery/jquery.js",
+          "reason": "Yetkisiz yol / CMS taraması (/wp-includes)",
+          "user_agent": "/wp-includes/js/jquery/jquery.js",
+          "signature": null
+        }
+      ]
+    },
+    {
+      "ip": "34.62.244.234",
+      "status": "blacklisted",
+      "severity": "low",
+      "total_blocked_requests": 1,
+      "first_seen": "2026-09-17 17:20:19",
+      "last_seen": "2026-09-17 17:20:19",
+      "attack_types": [
+        "CMS_PROBING_ATTACK"
+      ],
+      "reasons": [
+        "Yetkisiz yol / CMS taraması (/wp-includes)"
+      ],
+      "targeted_uris": [
+        "/wp-includes/js/jquery/jquery.js"
+      ],
+      "user_agents": [
+        "/wp-includes/js/jquery/jquery.js"
+      ],
+      "events": [
+        {
+          "timestamp": "2026-09-17 17:20:19",
+          "attack_type": "CMS_PROBING_ATTACK",
+          "method": "GET",
+          "uri": "/wp-includes/js/jquery/jquery.js",
+          "reason": "Yetkisiz yol / CMS taraması (/wp-includes)",
+          "user_agent": "/wp-includes/js/jquery/jquery.js",
+          "signature": null
+        }
+      ]
+    },
+    {
+      "ip": "34.91.36.73",
+      "status": "blacklisted",
+      "severity": "low",
+      "total_blocked_requests": 1,
+      "first_seen": "2026-09-12 13:42:51",
+      "last_seen": "2026-09-12 13:42:51",
+      "attack_types": [
+        "CMS_PROBING_ATTACK"
+      ],
+      "reasons": [
+        "Yetkisiz yol / CMS taraması (/wp-includes)"
+      ],
+      "targeted_uris": [
+        "/wp-includes/js/jquery/jquery.js"
+      ],
+      "user_agents": [
+        "/wp-includes/js/jquery/jquery.js"
+      ],
+      "events": [
+        {
+          "timestamp": "2026-09-12 13:42:51",
+          "attack_type": "CMS_PROBING_ATTACK",
+          "method": "GET",
+          "uri": "/wp-includes/js/jquery/jquery.js",
+          "reason": "Yetkisiz yol / CMS taraması (/wp-includes)",
+          "user_agent": "/wp-includes/js/jquery/jquery.js",
+          "signature": null
+        }
+      ]
+    },
+    {
+      "ip": "35.194.72.220",
+      "status": "blacklisted",
+      "severity": "low",
+      "total_blocked_requests": 1,
+      "first_seen": "2026-09-22 12:50:45",
+      "last_seen": "2026-09-22 12:50:45",
+      "attack_types": [
+        "CMS_PROBING_ATTACK"
+      ],
+      "reasons": [
+        "Yetkisiz yol / CMS taraması (/wp-includes)"
+      ],
+      "targeted_uris": [
+        "/wp-includes/js/jquery/jquery.js"
+      ],
+      "user_agents": [
+        "/wp-includes/js/jquery/jquery.js"
+      ],
+      "events": [
+        {
+          "timestamp": "2026-09-22 12:50:45",
+          "attack_type": "CMS_PROBING_ATTACK",
+          "method": "GET",
+          "uri": "/wp-includes/js/jquery/jquery.js",
+          "reason": "Yetkisiz yol / CMS taraması (/wp-includes)",
+          "user_agent": "/wp-includes/js/jquery/jquery.js",
+          "signature": null
+        }
+      ]
+    },
+    {
+      "ip": "35.203.187.5",
+      "status": "blacklisted",
+      "severity": "low",
+      "total_blocked_requests": 1,
+      "first_seen": "2026-09-20 16:24:10",
+      "last_seen": "2026-09-20 16:24:10",
+      "attack_types": [
+        "CMS_PROBING_ATTACK"
+      ],
+      "reasons": [
+        "Yetkisiz yol / CMS taraması (/wp-includes)"
+      ],
+      "targeted_uris": [
+        "/wp-includes/js/jquery/jquery.js"
+      ],
+      "user_agents": [
+        "/wp-includes/js/jquery/jquery.js"
+      ],
+      "events": [
+        {
+          "timestamp": "2026-09-20 16:24:10",
+          "attack_type": "CMS_PROBING_ATTACK",
+          "method": "GET",
+          "uri": "/wp-includes/js/jquery/jquery.js",
+          "reason": "Yetkisiz yol / CMS taraması (/wp-includes)",
+          "user_agent": "/wp-includes/js/jquery/jquery.js",
+          "signature": null
+        }
+      ]
+    },
+    {
+      "ip": "35.221.47.92",
+      "status": "blacklisted",
+      "severity": "low",
+      "total_blocked_requests": 1,
+      "first_seen": "2026-09-10 20:41:34",
+      "last_seen": "2026-09-10 20:41:34",
+      "attack_types": [
+        "CMS_PROBING_ATTACK"
+      ],
+      "reasons": [
+        "Yetkisiz yol / CMS taraması (/wp-includes)"
+      ],
+      "targeted_uris": [
+        "/wp-includes/js/jquery/jquery.js"
+      ],
+      "user_agents": [
+        "/wp-includes/js/jquery/jquery.js"
+      ],
+      "events": [
+        {
+          "timestamp": "2026-09-10 20:41:34",
+          "attack_type": "CMS_PROBING_ATTACK",
+          "method": "GET",
+          "uri": "/wp-includes/js/jquery/jquery.js",
+          "reason": "Yetkisiz yol / CMS taraması (/wp-includes)",
+          "user_agent": "/wp-includes/js/jquery/jquery.js",
+          "signature": null
+        }
+      ]
+    },
+    {
+      "ip": "35.226.30.74",
+      "status": "blacklisted",
+      "severity": "low",
+      "total_blocked_requests": 1,
+      "first_seen": "2026-09-09 15:56:37",
+      "last_seen": "2026-09-09 15:56:37",
+      "attack_types": [
+        "CMS_PROBING_ATTACK"
+      ],
+      "reasons": [
+        "Yetkisiz yol / CMS taraması (/wp-includes)"
+      ],
+      "targeted_uris": [
+        "/wp-includes/js/jquery/jquery.js"
+      ],
+      "user_agents": [
+        "/wp-includes/js/jquery/jquery.js"
+      ],
+      "events": [
+        {
+          "timestamp": "2026-09-09 15:56:37",
+          "attack_type": "CMS_PROBING_ATTACK",
+          "method": "GET",
+          "uri": "/wp-includes/js/jquery/jquery.js",
+          "reason": "Yetkisiz yol / CMS taraması (/wp-includes)",
+          "user_agent": "/wp-includes/js/jquery/jquery.js",
+          "signature": null
+        }
+      ]
+    },
+    {
+      "ip": "35.238.77.107",
+      "status": "blacklisted",
+      "severity": "low",
+      "total_blocked_requests": 1,
+      "first_seen": "2026-10-15 16:01:43",
+      "last_seen": "2026-10-15 16:01:43",
+      "attack_types": [
+        "CMS_PROBING_ATTACK"
+      ],
+      "reasons": [
+        "Yetkisiz yol / CMS taraması (/wp-includes)"
+      ],
+      "targeted_uris": [
+        "/wp-includes/js/jquery/jquery.js"
+      ],
+      "user_agents": [
+        "/wp-includes/js/jquery/jquery.js"
+      ],
+      "events": [
+        {
+          "timestamp": "2026-10-15 16:01:43",
+          "attack_type": "CMS_PROBING_ATTACK",
+          "method": "GET",
+          "uri": "/wp-includes/js/jquery/jquery.js",
+          "reason": "Yetkisiz yol / CMS taraması (/wp-includes)",
+          "user_agent": "/wp-includes/js/jquery/jquery.js",
+          "signature": null
+        }
+      ]
+    },
+    {
+      "ip": "35.245.15.205",
+      "status": "blacklisted",
+      "severity": "low",
+      "total_blocked_requests": 1,
+      "first_seen": "2026-10-12 17:33:19",
+      "last_seen": "2026-10-12 17:33:19",
+      "attack_types": [
+        "CMS_PROBING_ATTACK"
+      ],
+      "reasons": [
+        "Yetkisiz yol / CMS taraması (/wp-includes)"
+      ],
+      "targeted_uris": [
+        "/wp-includes/js/jquery/jquery.js"
+      ],
+      "user_agents": [
+        "/wp-includes/js/jquery/jquery.js"
+      ],
+      "events": [
+        {
+          "timestamp": "2026-10-12 17:33:19",
+          "attack_type": "CMS_PROBING_ATTACK",
+          "method": "GET",
+          "uri": "/wp-includes/js/jquery/jquery.js",
+          "reason": "Yetkisiz yol / CMS taraması (/wp-includes)",
+          "user_agent": "/wp-includes/js/jquery/jquery.js",
+          "signature": null
+        }
+      ]
+    },
+    {
+      "ip": "40.160.95.89",
+      "status": "blacklisted",
+      "severity": "low",
+      "total_blocked_requests": 1,
+      "first_seen": "2026-11-15 18:08:15",
+      "last_seen": "2026-11-15 18:08:15",
+      "attack_types": [
+        "CMS_PROBING_ATTACK"
+      ],
+      "reasons": [
+        "Yetkisiz yol / CMS taraması (/wp-content)"
+      ],
+      "targeted_uris": [
+        "/wp-content/plugins/plugins/cache.php"
+      ],
+      "user_agents": [
+        "Mozlila/5.0 (Linux; Android 7.0; SM-G892A Bulid/NRD90M; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/60.0.3112.107 Moblie Safari/537.36"
+      ],
+      "events": [
+        {
+          "timestamp": "2026-11-15 18:08:15",
+          "attack_type": "CMS_PROBING_ATTACK",
+          "method": "GET",
+          "uri": "/wp-content/plugins/plugins/cache.php",
+          "reason": "Yetkisiz yol / CMS taraması (/wp-content)",
+          "user_agent": "Mozlila/5.0 (Linux; Android 7.0; SM-G892A Bulid/NRD90M; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/60.0.3112.107 Moblie Safari/537.36",
+          "signature": "c381f61f693b283c"
+        }
+      ]
+    },
+    {
+      "ip": "45.131.193.223",
+      "status": "blacklisted",
+      "severity": "low",
+      "total_blocked_requests": 1,
+      "first_seen": "2026-10-27 09:24:52",
+      "last_seen": "2026-10-27 09:24:52",
+      "attack_types": [
+        "CMS_PROBING_ATTACK"
+      ],
+      "reasons": [
+        "Yetkisiz yol / CMS taraması (/wp-login.php)"
+      ],
+      "targeted_uris": [
+        "/wp-login.php"
+      ],
+      "user_agents": [
+        "/wp-login.php"
+      ],
+      "events": [
+        {
+          "timestamp": "2026-10-27 09:24:52",
+          "attack_type": "CMS_PROBING_ATTACK",
+          "method": "GET",
+          "uri": "/wp-login.php",
+          "reason": "Yetkisiz yol / CMS taraması (/wp-login.php)",
+          "user_agent": "/wp-login.php",
+          "signature": null
+        }
+      ]
+    },
+    {
+      "ip": "5.180.179.199",
+      "status": "blacklisted",
+      "severity": "low",
+      "total_blocked_requests": 1,
+      "first_seen": "2026-11-12 21:53:14",
+      "last_seen": "2026-11-12 21:53:14",
+      "attack_types": [
+        "CMS_PROBING_ATTACK"
+      ],
+      "reasons": [
+        "Yetkisiz yol / CMS taraması (/wp-login.php)"
+      ],
+      "targeted_uris": [
+        "/wp-login.php"
+      ],
+      "user_agents": [
+        "Mozilla/5.0"
+      ],
+      "events": [
+        {
+          "timestamp": "2026-11-12 21:53:14",
+          "attack_type": "CMS_PROBING_ATTACK",
+          "method": "GET",
+          "uri": "/wp-login.php",
+          "reason": "Yetkisiz yol / CMS taraması (/wp-login.php)",
+          "user_agent": "Mozilla/5.0",
+          "signature": "b266b2ae9d9b3cf6"
+        }
+      ]
+    },
+    {
+      "ip": "5.27.13.218",
+      "status": "blacklisted",
+      "severity": "high",
+      "total_blocked_requests": 1,
+      "first_seen": "2026-11-16 14:59:11",
+      "last_seen": "2026-11-16 14:59:11",
+      "attack_types": [
+        "CMS_PROBING_ATTACK"
+      ],
+      "reasons": [
+        "Yetkisiz yol / CMS taraması (/.env)"
+      ],
+      "targeted_uris": [
+        "/.env"
+      ],
+      "user_agents": [
+        "Mozilla/5.0 (Windows NT 10.0; Win64; x64) KuvarsAntiBug/3.0"
+      ],
+      "events": [
+        {
+          "timestamp": "2026-11-16 14:59:11",
+          "attack_type": "CMS_PROBING_ATTACK",
+          "method": "GET",
+          "uri": "/.env",
+          "reason": "Yetkisiz yol / CMS taraması (/.env)",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) KuvarsAntiBug/3.0",
+          "signature": "75ad25fe44d02a75"
+        }
+      ]
+    },
+    {
+      "ip": "51.158.253.231",
+      "status": "blacklisted",
+      "severity": "low",
+      "total_blocked_requests": 1,
+      "first_seen": "2026-09-25 15:44:46",
+      "last_seen": "2026-09-25 15:44:46",
+      "attack_types": [
+        "SECURITY_SCANNER_BOT"
+      ],
+      "reasons": [
+        "Tespit edilen tarayıcı bot: python-requests"
+      ],
+      "targeted_uris": [
+        "/"
+      ],
+      "user_agents": [
+        "python-requests/2.34.2"
+      ],
+      "events": [
+        {
+          "timestamp": "2026-09-25 15:44:46",
+          "attack_type": "SECURITY_SCANNER_BOT",
+          "method": "GET",
+          "uri": "/",
+          "reason": "Tespit edilen tarayıcı bot: python-requests",
+          "user_agent": "python-requests/2.34.2",
+          "signature": null
+        }
+      ]
+    },
+    {
+      "ip": "51.159.211.208",
+      "status": "blacklisted",
+      "severity": "low",
+      "total_blocked_requests": 1,
+      "first_seen": "2026-09-27 01:42:30",
+      "last_seen": "2026-09-27 01:42:30",
+      "attack_types": [
+        "SECURITY_SCANNER_BOT"
+      ],
+      "reasons": [
+        "Tespit edilen tarayıcı bot: python-requests"
+      ],
+      "targeted_uris": [
+        "/"
+      ],
+      "user_agents": [
+        "python-requests/2.34.2"
+      ],
+      "events": [
+        {
+          "timestamp": "2026-09-27 01:42:30",
+          "attack_type": "SECURITY_SCANNER_BOT",
+          "method": "GET",
+          "uri": "/",
+          "reason": "Tespit edilen tarayıcı bot: python-requests",
+          "user_agent": "python-requests/2.34.2",
+          "signature": null
+        }
+      ]
+    },
+    {
+      "ip": "98.98.100.230",
+      "status": "blacklisted",
+      "severity": "low",
+      "total_blocked_requests": 1,
+      "first_seen": "2026-11-12 11:11:57",
+      "last_seen": "2026-11-12 11:11:57",
+      "attack_types": [
+        "CMS_PROBING_ATTACK"
+      ],
+      "reasons": [
+        "Yetkisiz yol / CMS taraması (/wp-login.php)"
+      ],
+      "targeted_uris": [
+        "/wp-login.php"
+      ],
+      "user_agents": [
+        "Mozilla/5.0"
+      ],
+      "events": [
+        {
+          "timestamp": "2026-11-12 11:11:57",
+          "attack_type": "CMS_PROBING_ATTACK",
+          "method": "GET",
+          "uri": "/wp-login.php",
+          "reason": "Yetkisiz yol / CMS taraması (/wp-login.php)",
+          "user_agent": "Mozilla/5.0",
+          "signature": "13ba29521a615d6b"
+        }
+      ]
+    }
+  ]
+}
